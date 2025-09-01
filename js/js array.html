@@ -1,0 +1,13 @@
+<html>
+  <head>
+    <title>array sum example</title>
+  </head>
+  <body>
+    <h1 id="arrayresult">result will be appear here</h1>
+    <script>
+      let numbers=[5,10,15,20];
+      let sum = numbers.reduce((total,num)=>total +num,0);
+      document.getElementById("arrayresult").textContent="array:"+numbers.join(",")+"|sum:"+sum;
+    </script>
+  </body>
+</html>

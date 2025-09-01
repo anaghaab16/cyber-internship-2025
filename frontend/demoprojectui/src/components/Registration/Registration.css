@@ -1,0 +1,24 @@
+h1{
+    color:turquoise;
+    font-style:times new roman;
+    font-size: 40px;
+    text-align:center;
+    text-shadow:2px 2px 2px;
+}
+label{
+    color:aliceblue;
+    font-family:copperplate gothic light;
+    font-size: 30px;
+}
+body{
+    background-image:url(pexels-steve-29708303.jpg);
+    background-repeat:no repeat;
+    background-size:cover;
+     text-align: center;
+    border-style:dashed;
+    border-color:darkmagenta;
+    border-radius:18px;
+    outline-width: medium;
+    padding:100px 100px 75px 50px;
+   
+}
